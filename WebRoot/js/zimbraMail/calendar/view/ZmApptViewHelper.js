@@ -195,7 +195,7 @@ function(origAppt, controller) {
 		organizer: organizer,
 		sentBy: sentBy,
 		when: appt.getDurationText(false, false),
-		location: appt.getLocation(),
+		location: AjxStringUtil.htmlEncode(appt.getLocation()),
 		width: "250",
         hideAttendees: true
 	};
