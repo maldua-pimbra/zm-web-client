@@ -874,12 +874,9 @@ if (application.getInitParameter("offlineMode") != null) {
                                     <label for="client"><fmt:message key="versionHeaderLabel"/></label>
                                     <div style="position: relative;">
                                         <select id="client" name="client" onchange="clientChange(this.options[this.selectedIndex].value)">
-                                            <option value="preferred" <c:if test="${client eq 'preferred'}">selected</c:if> > <fmt:message key="clientPreferred"/></option>
+                                            <option value="preferred"> <fmt:message key="clientPreferred"/></option>
                                             <c:if test="${isClassicWebClientSupported}">
-                                                <option value="advanced" <c:if test="${client eq 'advanced'}">selected</c:if>> <fmt:message key="clientAdvanced"/></option>
-                                            </c:if>
-                                            <c:if test="${modernSupported}">
-                                                <option value="modern" <c:if test="${client eq 'modern'}">selected</c:if>> <fmt:message key="clientModern"/></option>
+                                                <option value="advanced" selected> <fmt:message key="clientAdvanced"/></option>
                                             </c:if>
                                         </select>
                                         <input type="button" class="alignWhatsThis" onclick="showTooltip();" id='ZLoginWhatsThisButton' />
